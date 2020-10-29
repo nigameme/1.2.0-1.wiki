@@ -3,7 +3,7 @@
 - [使い方](https://github.com/nigameme/1.2.0-1/wiki#使い方)
 - [注意事項](https://github.com/nigameme/1.2.0-1/wiki#注意事項)
 - [自動化機能](https://github.com/nigameme/1.2.0-1/wiki#自動化機能)
-- [お問い合わせ]
+- [[お問い合わせ]]
 ## 各部名称
 ![](https://i.imgur.com/YoLcVZL.jpg)
 - **ボタン**<br>
